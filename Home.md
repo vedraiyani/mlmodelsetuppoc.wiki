@@ -1,2 +1,4 @@
 Welcome to the mlmodelsetuppoc wiki!
-[Link Text](Material-Doc)
+[Material Doc](Material-Doc)
+[PrimeNG Doc](PrimeNG-Doc)
+[FundamentalNGX Doc](FundamentalNGX-Doc)
