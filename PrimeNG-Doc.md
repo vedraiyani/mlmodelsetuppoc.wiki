@@ -15,6 +15,13 @@ https://github.com/vedraiyani/mlmodelsetuppoc/
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 ## Pros and Cons
+
+### Pros:
+I don’t want to sound too biased, so I want to start with mentioning some real advantages that this library has. First of all, it is well composed and pretty much understandable (though I’ll talk on some consistency issues later), it’s source code is clear and for the most part, well organized, and it can be used easily with Angular. It has been a real pleasure diving into it (I was very excited on commiting my first contribution), and it really boosts ones knowledge of how Angular components do really interact.
+
+### Cons:
+Inconsistent API. The problem with PrimeNG here is that it consists of components, but fails to provide all (or at least basic) events to bind from your code to.Take, for example, the AutoComplete component. This particular issue is related to a previous version and is fixed by now, but there are lots of other similar missing API points. The ‘p-AutoComplete’ component provided an (onFocus) output, which emitted the (focus) event of the original input element inside that component, but it did not provide an (onBlur) output! The client needed to show an info label whenever user focuses on the autocomplete input, which was easily done with the (onFocus) output, and, logically, the message would have been removed as soon as the user navigated away from the input, which was, on the contrary, impossible, because there was no event to bind a method to.
+
 ## Accessibility
 ## i18n support
 ## Performance
