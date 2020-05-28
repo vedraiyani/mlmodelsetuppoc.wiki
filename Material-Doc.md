@@ -19,8 +19,7 @@ What do we mean by "high-quality" components?
 ## Github/Demo link
 ### Tested Version : 9.2.2
 
-https://github.com/vedraiyani/mlmodelsetuppoc/
-
+https://github.com/vedraiyani/mlmodelsetuppoc/  
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 

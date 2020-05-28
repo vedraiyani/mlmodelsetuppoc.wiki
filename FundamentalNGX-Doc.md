@@ -21,7 +21,7 @@ Welcomes multiple contributors within its community and allows for fast release 
 
 ## Github/Demo link
 ### Tested Version : 0.17.1
-https://github.com/vedraiyani/mlmodelsetuppoc/
+https://github.com/vedraiyani/mlmodelsetuppoc/  
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 

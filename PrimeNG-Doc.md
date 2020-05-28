@@ -13,8 +13,7 @@ PrimeNG is a collection of rich UI components for Angular. All widgets are open 
 ## Github/Demo link
 ### Tested Version : 9.0.6
 
-https://github.com/vedraiyani/mlmodelsetuppoc/
-
+https://github.com/vedraiyani/mlmodelsetuppoc/  
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 ## Pros and Cons
