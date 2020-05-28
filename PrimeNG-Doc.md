@@ -11,7 +11,10 @@ PrimeNG is a collection of rich UI components for Angular. All widgets are open 
 * Mobile: Enhanced mobile user experience with touch optimized responsive design elements.
 
 ## Github/Demo link
+### Tested Version : 9.0.6
+
 https://github.com/vedraiyani/mlmodelsetuppoc/
+
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 ## Pros and Cons
@@ -31,6 +34,16 @@ I don’t want to sound too biased, so I want to start with mentioning some real
 ## Accessibility
 https://github.com/primefaces/primeng/wiki/Accessibility
 
+RTL
+RTL is enabled by adding "ui-rtl" style class along with dir="rtl" to an ancestor element of PrimeNG components.
+https://primefaces.org/primeng/showcase/#/rtl
+
+Responsive
+.ui-fluid style class provides fluid width to components for efficient use of space in screen. This example demonstrates ui-fluid in combination with Grid CSS and the components having built-in responsive modes like Table. Note that Grid CSS is not mandatory, any grid system can be used with ui-fluid.
+https://primefaces.org/primeng/showcase/#/responsive
+
 ## i18n support
+https://angular.io/guide/i18n
+
 ## Performance
 ## Deploy to CF cloud using containers

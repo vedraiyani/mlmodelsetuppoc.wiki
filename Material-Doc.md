@@ -17,7 +17,10 @@ What do we mean by "high-quality" components?
 * Code is clean and well-documented to serve as an example for Angular developers.
 
 ## Github/Demo link
+### Tested Version : 9.2.2
+
 https://github.com/vedraiyani/mlmodelsetuppoc/
+
 https://vedraiyani.github.io/mlmodelsetuppoc/
 
 
@@ -48,9 +51,11 @@ We aim for great user experience with the following screen readers:
 * iOS: VoiceOver with Safari
 * Android: Android Accessibility Suite (formerly TalkBack) with Chrome.
 * Chrome OS: ChromeVox with Chrome.
-
+https://angular.io/guide/accessibility
 
 ## i18n support
+https://angular.io/guide/i18n
+
 ## Performance
 This UI library will be perfect for an enterprise development, which is tightly integrated with external customers pages, company's website, mobile apps. Choose this framework if you’re ready to accept a limited set of bundled components or have resources to fill those gaps by yourself.
 * Functionality: 3.5/5
